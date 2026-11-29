@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Ricardo Lima, tenho 21 anos e sou natural de São Paulo. Atualmente, estou cursando Engenharia de Software na UTFPR.
+Me chamo Ricardo Lima, tenho 22 anos e sou natural de São Paulo. Atualmente, estou cursando Engenharia de Software na UTFPR.
 
 <div align="left">  
   <a href ="https://www.linkedin.com/in/ricardo-lima-5720a4336" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
